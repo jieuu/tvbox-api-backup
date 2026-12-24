@@ -1,5 +1,5 @@
 {
-  "spider": "https://us02-imgcdn.ymcart.com/29748/2026/12/15/e/0/e0cc7aeaa47a7aac.png;md5;e0cc7aeaa47a7aac2a451de244b7a776",
+  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/5cca79f28bfb84549073644bfff7c1ef.png;md5;30a59632d4633515621d4f3f4ba8fd83",
   "logo": "https://i.guancha.cn/bbs/2026/10/31/20261031121318i8530aef7.jpg",
   "wallpaper": "https://www.yumus.cn/api/?brand=360&type=0",
   "lives": [
@@ -327,6 +327,24 @@
         "danmu": true,
         "danmu_api": "https://dm.211.li/nonay"
       }
+    },
+    {
+      "key": "AiZj",
+      "name": "📺爱追剧┃追剧",
+      "type": 3,
+      "api": "csp_AiZj",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "NiuFan",
+      "name": "🐂牛番┃动漫",
+      "type": 3,
+      "api": "csp_NiuFan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "xifan",
