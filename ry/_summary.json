@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-26 20:33:58",
+  "time": "2026-12-27 21:11:50",
   "output_dir": "/home/runner/work/tvbox-api-backup/tvbox-api-backup/ry",
   "total": 8,
-  "success": 6,
+  "success": 3,
   "items": [
     {
       "name": "潇洒下载",
@@ -39,20 +39,23 @@
     {
       "name": "天神下载",
       "url": "https://cdn.jsdelivr.net/gh/IY-CPU/IY@main/天神小屋.png",
-      "file": "./ry/天神下载.json",
-      "ok": true
+      "file": null,
+      "ok": false,
+      "error": "all failed: HTTP 403"
     },
     {
       "name": "应用市场二",
       "url": "https://cdn.jsdelivr.net/gh/woshishiq1/hipy-drpy2@main/wzxxcz/json/market.json",
-      "file": "./ry/应用市场二.json",
-      "ok": true
+      "file": null,
+      "ok": false,
+      "error": "all failed: HTTP 403"
     },
     {
       "name": "应用市场一",
       "url": "https://cdn.jsdelivr.net/gh/SimonWang911/simonwangsub@main/appupdate/appupdate.json",
-      "file": "./ry/应用市场一.json",
-      "ok": true
+      "file": null,
+      "ok": false,
+      "error": "all failed: HTTP 403"
     }
   ]
 }
